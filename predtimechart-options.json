@@ -144,6 +144,7 @@
         "epiENGAGE-ensemble_long",
         "epiENGAGE-ensemble_short",
         "epiENGAGE-lop_norm",
+        "epiENGAGE-renewal_rt",
         "epiforecasts-dyngam"
     ],
     "initial_checked_models": [
@@ -156,6 +157,7 @@
         "VTSanghani-PRIME": "https://github.com/reichlab/flu-metrocast/blob/main/model-metadata/VTSanghani-PRIME.yml",
         "ACCIDDA-InfluPaint": "https://github.com/reichlab/flu-metrocast/blob/main/model-metadata/ACCIDDA-InfluPaint.yml",
         "epiENGAGE-ensemble_long": "https://github.com/reichlab/flu-metrocast/blob/main/model-metadata/epiENGAGE-ensemble_long.yml",
+        "epiENGAGE-renewal_rt": "https://github.com/reichlab/flu-metrocast/blob/main/model-metadata/epiENGAGE-renewal_rt.yml",
         "epiENGAGE-baseline": "https://github.com/reichlab/flu-metrocast/blob/main/model-metadata/epiENGAGE-baseline.yml",
         "FluSight-ensemble": "https://github.com/reichlab/flu-metrocast/blob/main/model-metadata/FluSight-ensemble.yml",
         "epiENGAGE-INFLAenza": "https://github.com/reichlab/flu-metrocast/blob/main/model-metadata/epiENGAGE-INFLAenza.yml",
